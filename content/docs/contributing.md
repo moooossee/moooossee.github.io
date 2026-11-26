@@ -23,6 +23,7 @@ Translations reach users in a future app release.
 | Contributor | Language |
 | --- | --- |
 | [Moose](https://github.com/moooossee) | English (original text) |
+| [David D](https://github.com/Dadu042) | French (France) |
 
 ## Report a problem
 
