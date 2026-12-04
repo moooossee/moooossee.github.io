@@ -5,14 +5,14 @@ weight = 6
 +++
 ## Get the source
 
-To build the 0.8.5 release:
+To build the 1.0.0 release:
 
 ```sh
-git clone --branch v0.8.5 https://github.com/moooossee/moose.git
+git clone --branch v1.0.0 https://github.com/moooossee/moose.git
 cd moose
 ```
 
-Moose is written in Rust and uses GTK 4 and libadwaita for its interface. See the release's [Cargo.toml](https://github.com/moooossee/moose/blob/v0.8.5/Cargo.toml) and [Flatpak manifest](https://github.com/moooossee/moose/blob/v0.8.5/io.github.moooossee.Moose.yml) for its dependencies. For development work, clone the default branch instead or follow [Contributing](@/docs/contributing.md).
+Moose is written in Rust and uses GTK 4 and libadwaita for its interface. See the release's [Cargo.toml](https://github.com/moooossee/moose/blob/v1.0.0/Cargo.toml) and [Flatpak manifest](https://github.com/moooossee/moose/blob/v1.0.0/io.github.moooossee.Moose.yml) for its dependencies. For development work, clone the default branch or follow [Contributing](@/docs/contributing.md).
 
 ## Flatpak build
 
@@ -29,7 +29,7 @@ Keep `Cargo.lock` and `cargo-sources.json` together from the same release so the
 
 ## Native build
 
-You need Rust 1.92 or newer, Meson 1.4 or newer, GTK 4, libadwaita, GtkSourceView 5, SQLite with FTS5, and Poppler's `pdftotext` tool. Match the desktop library versions and features in `Cargo.toml`; the Flatpak build uses the GNOME 51 SDK.
+You need Rust 1.92 or newer, Meson 1.4 or newer, GTK 4, libadwaita, GtkSourceView 5, SQLite with FTS5, gettext and Poppler's `pdftotext` tool. For local text recognition, install Tesseract and Poppler's `pdfinfo`, `pdfimages`, `pdftohtml` and `pdftoppm` tools. Match the desktop library versions and features in `Cargo.toml`. The Flatpak build uses the GNOME 51 SDK.
 
 ```sh
 meson setup builddir-native -Dgui=true

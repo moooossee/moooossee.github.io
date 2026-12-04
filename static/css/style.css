@@ -134,7 +134,7 @@ kbd { padding: 2px 5px; border: 1px solid var(--border-color); border-bottom-wid
 .app-install .button { width: 100%; }
 .app-install > span { color: var(--muted-color); font-size: .75rem; }
 .screenshot-viewer { margin: 0 0 24px; }
-.preview-tabs { display: flex; justify-content: center; gap: 6px; width: fit-content; max-width: 100%; margin: 0 auto 8px; }
+.preview-tabs { display: flex; flex-wrap: wrap; justify-content: center; gap: 6px; width: fit-content; max-width: 100%; margin: 0 auto 8px; }
 .preview-tab { display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-width: 100px; min-height: 34px; padding: 7px 16px; border: 0; border-radius: 6px; background: transparent; color: var(--window-fg-color); font-size: .8125rem; }
 .preview-tab:hover { background: var(--hover-color); }
 .preview-tab[aria-pressed='true'] { background: var(--selected-color); font-weight: 700; }
@@ -317,8 +317,8 @@ kbd { padding: 2px 5px; border: 1px solid var(--border-color); border-bottom-wid
   .app-identity p { margin-bottom: 4px; font-size: .8125rem; }
   .app-install { grid-column: 1 / -1; flex-direction: row; justify-content: flex-start; gap: 12px; }
   .app-install .button { width: 128px; min-height: 40px; }
-  .preview-tabs { justify-content: space-between; gap: 0; width: 100%; }
-  .preview-tab { min-width: 0; min-height: 40px; padding-inline: 12px; }
+  .preview-tabs { gap: 4px; width: 100%; }
+  .preview-tab { min-width: 0; min-height: 40px; padding-inline: 8px; }
   .screenshot-viewer { margin-bottom: 20px; }
   .preferences-group { margin-bottom: 28px; }
   .feature-detail > summary { gap: 12px; padding-inline: 12px; }

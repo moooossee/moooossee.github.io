@@ -8,6 +8,7 @@ weight = 5
 | Action | Shortcut |
 | --- | --- |
 | New conversation | `Ctrl+N` |
+| New folder | `Ctrl+Shift+N` |
 | Focus the message composer | `Ctrl+L` |
 | Search chats | `Ctrl+F` |
 | Open the model manager | `Ctrl+M` |
@@ -32,7 +33,7 @@ Press **Enter** to send and **Shift+Enter** for a new line. Type `/` at the star
 
 You can use a command on its own or put it before your question, such as `/calculator What is 18% of 2450?`. Commands change the tool settings for the conversation; enabling a tool lets the model decide when to use it.
 
-Tools require a compatible Ollama or Ollama Cloud model. Web asks for separate permission and is blocked by Local Only. You can also use **Chat Settings → Tools** or the active tool buttons above the message box. See [Web and Calculator](@/docs/models-and-providers.md#web-and-calculator).
+Tools require a compatible local or cloud model. Web asks for separate permission and is blocked by Local Only. You can also use **Chat Settings → Tools** or the active tool buttons above the message box. See [Web and Calculator](@/docs/models-and-providers.md#web-and-calculator).
 
 ## Browse image previews
 
@@ -40,6 +41,6 @@ When a message contains several images, open one and use **Left** or **Right** t
 
 ## Customize shortcuts
 
-Open **Preferences → Shortcuts** to change, clear, or reset a shortcut. Each action needs a distinct key combination. Printable keys need a modifier such as Ctrl, Alt, Shift, or Super.
+Open **Preferences → Shortcuts** and select an action. Press the new key combination, then choose **Set**. Each action needs a distinct binding. Printable keys need a modifier such as Ctrl, Alt, Shift or Super.
 
-Clear a binding to disable it, or reset shortcuts to restore the defaults.
+Use **Disable** or **Reset** for a single action. **Reset All** restores the default shortcuts.

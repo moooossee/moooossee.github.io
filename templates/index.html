@@ -10,16 +10,18 @@
 
   <figure class="screenshot-viewer" aria-label="Moose screenshots">
     <div class="preview-tabs" role="group" aria-label="App screenshots" hidden>
-      <button type="button" class="preview-tab" data-image="{{ get_url(path='images/chat.webp') }}" data-full-image="{{ get_url(path='images/chat.png') }}" data-alt="Moose with saved conversations and a formatted model response." data-caption="Chat with a local model." data-label="Chat" aria-label="Show Chat screenshot" aria-pressed="true">{{ <icon name="chat-message-new-symbolic" /> }}Chat</button>
+      <button type="button" class="preview-tab" data-image="{{ get_url(path='images/chat.webp') }}" data-full-image="{{ get_url(path='images/chat.png') }}" data-alt="Moose with chat folders and a formatted answer." data-caption="Keep related chats in folders and read formatted answers." data-label="Chat" aria-label="Show Chat screenshot" aria-pressed="true">{{ <icon name="chat-message-new-symbolic" /> }}Chat</button>
+      <button type="button" class="preview-tab" data-image="{{ get_url(path='images/local-images.webp') }}" data-full-image="{{ get_url(path='images/local-images.png') }}" data-alt="Moose's image viewer showing an illustration generated locally." data-caption="Create images on your device and open them in the viewer." data-label="Images" aria-label="Show Images screenshot" aria-pressed="false">{{ <icon name="video-display-symbolic" /> }}Images</button>
+      <button type="button" class="preview-tab" data-image="{{ get_url(path='images/text-recognition.webp') }}" data-full-image="{{ get_url(path='images/text-recognition.png') }}" data-alt="Moose Text Recognition preferences with downloadable language models." data-caption="Download the languages you need to read photos and scans on your device." data-label="Text Recognition" aria-label="Show Text Recognition screenshot" aria-pressed="false">{{ <icon name="document-properties-symbolic" /> }}Text Recognition</button>
       <button type="button" class="preview-tab" data-image="{{ get_url(path='images/files.webp') }}" data-full-image="{{ get_url(path='images/files.png') }}" data-alt="Moose Files with attachments and generated documents." data-caption="Browse attachments and generated documents." data-label="Files" aria-label="Show Files screenshot" aria-pressed="false">{{ <icon name="folder-symbolic" /> }}Files</button>
       <button type="button" class="preview-tab" data-image="{{ get_url(path='images/privacy.webp') }}" data-full-image="{{ get_url(path='images/privacy.png') }}" data-alt="Moose privacy settings with Local Only mode and sharing permissions." data-caption="Choose what to share with online services." data-label="Privacy" aria-label="Show Privacy screenshot" aria-pressed="false">{{ <icon name="security-high-symbolic" /> }}Privacy</button>
     </div>
-    <a href="{{ get_url(path='images/chat.png') }}" class="screenshot-link" aria-label="Open full-size Chat screenshot"><img id="app-screenshot" src="{{ get_url(path='images/chat.webp') }}" width="1650" height="982" fetchpriority="high" decoding="async" alt="Moose with saved conversations and a formatted model response."></a>
-    <figcaption id="preview-caption" aria-live="polite">Chat with a local model.</figcaption>
+    <a href="{{ get_url(path='images/chat.png') }}" class="screenshot-link" aria-label="Open full-size Chat screenshot"><img id="app-screenshot" src="{{ get_url(path='images/chat.webp') }}" width="1651" height="992" fetchpriority="high" decoding="async" alt="Moose with chat folders and a formatted answer."></a>
+    <figcaption id="preview-caption" aria-live="polite">Keep related chats in folders and read formatted answers.</figcaption>
   </figure>
 
   <div class="preferences-page">
-    <section class="app-description" aria-labelledby="description-title"><h2 id="description-title">Chat with local and cloud AI on Linux</h2><p>Ask questions, work on your writing and talk through code in a native Linux app. Run models on your computer with Ollama, connect your own server, or choose an online service such as OpenRouter.</p><p>Bring your files into the conversation, look things up with a compatible model, or turn an answer into a document. Your chats, drafts and created files stay saved on your device.</p></section>
+    <section class="app-description" aria-labelledby="description-title"><h2 id="description-title">Chat with local and cloud AI on Linux</h2><p>Ask questions, work on your writing and talk through code in a native Linux app. Run models on your computer with Ollama, connect your own server, or choose an online service such as OpenRouter.</p><p>Create and edit images on your device, pull text from a scan, or turn an answer into a document. Keep related conversations in folders and find your uploads and finished files together in Files.</p></section>
 
     <section class="preferences-group" id="features" aria-labelledby="features-title">
       <header class="group-heading"><h2 id="features-title">Features</h2><p>Models, files and conversations in one application.</p></header>
@@ -28,18 +30,29 @@
           <summary><span class="row-icon">{{ <icon name="chat-message-new-symbolic" size={16} /> }}</span><span class="row-label"><strong id="conversation-essentials-title">Conversations</strong><span>Files, formatted answers, saved drafts and flexible conversations.</span></span><span class="row-chevron">{{ <icon name="pan-down-symbolic" size={16} /> }}</span></summary>
           <div class="detail-body">
             <ul class="feature-list">
-              <li>Create documents, spreadsheets and presentations from a request or an answer you already have.</li>
-              <li>Find your uploads and generated documents together in Files, with previews, search and links back to their chats.</li>
-              <li>Find models for everyday questions, coding, pictures or documents, with filters for download size and features.</li>
-              <li>Download Ollama and compatible Hugging Face GGUF models by name, link or Ollama command.</li>
-              <li>Install, update and repair Moose-managed Ollama while keeping your models and chats.</li>
-              <li>Search the web, read public pages and check calculations with compatible Ollama and Ollama Cloud models.</li>
-              <li>Attach images, PDFs, text files and code, or search your local document library with source excerpts.</li>
+              <li>Drag related chats into folders and search within a folder.</li>
+              <li>Check context usage as you write and adjust the context window for Ollama.</li>
               <li>Read formatted code, math and model reasoning as answers arrive, and copy tables as Markdown.</li>
               <li>Edit messages, try another answer or continue an incomplete response while keeping previous versions.</li>
-              <li>Save drafts automatically and export chats with their sources, tool results and copies of created files in JSON.</li>
+              <li>Save drafts automatically and export chats with sources, tool results and copies of files in JSON.</li>
             </ul>
-            <p>Images require a model with vision support. PDFs need selectable text. See <a href="{{ get_url(path='@/docs/files-and-documents.md') }}">Files and documents</a>.</p>
+            <p><a href="{{ get_url(path='@/docs/getting-started.md#organize-your-chats') }}">Organize your chats</a><span aria-hidden="true"> / </span><a href="{{ get_url(path='@/docs/keyboard-shortcuts.md') }}">Keyboard shortcuts</a></p>
+          </div>
+        </details>
+        <details class="feature-detail">
+          <summary><span class="row-icon">{{ <icon name="video-display-symbolic" size={16} /> }}</span><span class="row-label"><strong>Local Images</strong><span>Create, edit and enlarge images on your device.</span></span><span class="row-chevron">{{ <icon name="pan-down-symbolic" size={16} /> }}</span></summary>
+          <div class="detail-body">
+            <p>Start from a prompt or open an image from a chat or Files to edit it. Install the local image engine and a compatible model from Image Models.</p>
+            <p>Choose a preset or adjust the size and other settings yourself. Image Settings shows whether Moose detects a usable GPU and offers a CPU option. You can also download an upscaler to enlarge an image you already have.</p>
+            <p><a href="{{ get_url(path='@/docs/files-and-documents.md#create-and-edit-images') }}">Create and edit images</a></p>
+          </div>
+        </details>
+        <details class="feature-detail">
+          <summary><span class="row-icon">{{ <icon name="document-properties-symbolic" size={16} /> }}</span><span class="row-label"><strong>Text Recognition</strong><span>Read text in photos and scanned PDFs.</span></span><span class="row-chevron">{{ <icon name="pan-down-symbolic" size={16} /> }}</span></summary>
+          <div class="detail-body">
+            <p>Choose the languages or writing systems you need in Preferences → Text Recognition. Moose extracts text on your device and can show the original region when it is unsure about a number.</p>
+            <p>Use recognized text in a chat or keep it with a file in your searchable library.</p>
+            <p><a href="{{ get_url(path='@/docs/files-and-documents.md#recognize-text-in-photos-and-scans') }}">Recognize text in photos and scans</a></p>
           </div>
         </details>
         <details class="feature-detail">
@@ -47,7 +60,7 @@
           <div class="detail-body">
             <p>Put together a report, a budget or slides for a class. Choose Create Document beside the message box, pick a name and format, and describe what you need. You can also turn a finished answer into a file from its document button.</p>
             <p>Choose from 13 formats, including PDF, Word, Excel, PowerPoint, OpenDocument, Markdown and CSV. Finished documents stay with the answer, ready to preview, open in another application or save to your computer.</p>
-            <p>They also appear in Files. Use the Generated filter to find them, search by name, contents or chat title, and choose Open Chat to return to the answer they came from. JSON chat exports include copies of the files; Markdown and plain text exports list their names.</p>
+            <p>They also appear in Files. Use the Generated filter to find them, search by name, contents or chat title, and choose Open Chat to return to the answer they came from. JSON chat exports include copies of the files. Markdown and plain text exports list their names.</p>
             <p><a href="{{ get_url(path='@/docs/files-and-documents.md#create-a-document') }}">Create your first document</a><span aria-hidden="true"> / </span><a href="{{ get_url(path='@/docs/files-and-documents.md#export-a-conversation') }}">Export a conversation</a></p>
           </div>
         </details>
@@ -63,8 +76,8 @@
         <details class="feature-detail">
           <summary><span class="row-icon">{{ <icon name="web-browser-symbolic" size={16} /> }}</span><span class="row-label"><strong id="tools-title">Web and Calculator</strong><span>Look things up and follow the sources.</span></span><span class="row-chevron">{{ <icon name="pan-down-symbolic" size={16} /> }}</span></summary>
           <div class="detail-body">
-            <p>Look something up or check a calculation without leaving your conversation. With a compatible Ollama or Ollama Cloud model, turn on Web or Calculator in Chat Settings, or type <code>/web</code> or <code>/calculator</code>. You can see what the tools did and read their sources alongside the answer.</p>
-            <p>Web starts with DuckDuckGo, without a search account. Choose Brave Search, SearXNG or Links Only in Preferences → Web. Web asks for separate permission before first use and is blocked by Local Only mode. Calculator runs on your device; its results are shared with your chat's model.</p>
+            <p>Look something up or check a calculation with a compatible local or cloud model. Turn on Web or Calculator in Chat Settings, or type <code>/web</code> or <code>/calculator</code>. You can see what the tools did and read their sources alongside the answer.</p>
+            <p>Web starts with DuckDuckGo, without a search account. Choose Brave Search, SearXNG or Links Only in Preferences → Web. Web asks for separate permission before first use and is blocked by Local Only mode. Calculator runs on your device and shares its results with your chat's model.</p>
             <p><a href="{{ get_url(path='@/docs/models-and-providers.md#web-and-calculator') }}">Use Web and Calculator</a><span aria-hidden="true"> / </span><a href="{{ get_url(path='@/docs/privacy.md#web-permissions') }}">Web permissions</a></p>
           </div>
         </details>
@@ -83,7 +96,7 @@
             <p>Use Ollama managed by Moose, connect an existing Ollama instance, or bring your own credentials for a cloud provider:</p>
             <ul class="provider-list">{% for provider in config.extra.providers %}<li>{{ provider }}</li>{% endfor %}</ul>
             <p>If your service is not listed, add a custom connection using a compatible API. Moose can find available models or let you add them by name. Images and reasoning options depend on the model you choose.</p>
-            <p>Local Only mode uses Moose-managed Ollama and blocks cloud connections, external Ollama and web tools. Remote chats ask permission before sharing messages, and files need separate permission. Keys are kept in your desktop's secure key storage.</p>
+            <p>Local Only keeps chat inference on Moose-managed Ollama and blocks cloud connections, external Ollama and web tools. Image generation and text recognition run on your device. Remote chats ask permission before sharing messages or files. Keys are kept in your desktop's secure key storage.</p>
             <p><a href="{{ get_url(path='@/docs/models-and-providers.md') }}">Models and providers</a><span aria-hidden="true"> / </span><a href="{{ get_url(path='@/docs/privacy.md') }}">Privacy and sharing</a></p>
           </div>
         </details>

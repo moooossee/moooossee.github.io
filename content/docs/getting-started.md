@@ -1,6 +1,6 @@
 +++
 title = "Getting started"
-description = "Install Moose, find your first model, create a document, try Web and Calculator, and pick up where you left off."
+description = "Install Moose, start a conversation, try chat tools and organize your chats."
 weight = 1
 +++
 ## Install from Flathub
@@ -58,21 +58,23 @@ See [Models and providers](@/docs/models-and-providers.md) for the full provider
 
 ## Try Web and Calculator
 
-Select an Ollama or Ollama Cloud model that supports tools. Open **Chat Settings → Tools**, turn on **Web** or **Calculator**, then choose **Save Changes**. You can also type `/web` or `/calculator` at the start of the message box, select the command, and ask your question.
+Select a local or cloud model that supports tools. Open **Chat Settings → Tools**, turn on **Web** or **Calculator**, then choose **Save Changes**. You can also type `/web` or `/calculator` at the start of the message box, select the command, and ask your question.
 
 Web uses DuckDuckGo by default, without a search account. It asks for permission before first use and stays off in Local Only mode. Choose **Preferences → Web** to change the search service or manage remembered web permissions.
 
 Calculator runs on your device and sends its results back to the selected model to help finish the answer. Tool activity and web sources appear with the response and stay with saved chats and exports. Turn a tool off from its button above the message box or with `/web off` or `/calculator off`.
 
-Tools are currently available only with compatible Ollama and Ollama Cloud models. Connecting another service, including OpenRouter, does not enable Web or Calculator for that service. See [Web and Calculator](@/docs/models-and-providers.md#web-and-calculator) for details.
+See [Web and Calculator](@/docs/models-and-providers.md#web-and-calculator) for model compatibility and search settings.
 
 ## Bring a file
 
 Use the attachment button, drop a file into the chat, or paste a screenshot. You can attach images, PDFs, text, Markdown, and code.
 
-Images need a model with vision support. PDFs need selectable text; scanned pages are not read automatically. See [Files and documents](@/docs/files-and-documents.md) for details.
+Use a vision model to ask about a picture. To use the text in photos and scanned PDFs, download the languages you need in **Preferences → Text Recognition**. See [Files and documents](@/docs/files-and-documents.md#recognize-text-in-photos-and-scans) for the recognition options.
 
-Attachments appear in compact previews above the message box. Open a sent image to fit it to the window or see it at its original size. If a message has several images, use the buttons or arrow keys to browse them.
+Attachments appear in compact previews above the message box. Import progress and the cancel action stay in the composer toolbar while you write. Open a sent image to fit it to the window or see it at its original size. If a message has several images, use the buttons or arrow keys to browse them.
+
+For images you want to make or change, use **Create Image** next to the message box. See [Create and edit images](@/docs/files-and-documents.md#create-and-edit-images).
 
 ## Create your first document
 
@@ -84,11 +86,19 @@ Moose supports PDF, Word, Excel, PowerPoint, OpenDocument and text and data form
 
 Your created documents stay with the answer and appear in **Files → Generated**. Search by name, contents or chat title, and choose **Open Chat** to return to the answer they came from. See [Files and documents](@/docs/files-and-documents.md#create-a-document) for all formats and actions.
 
+## Organize your chats
+
+Choose **New Folder…** from the main menu or press **Ctrl+Shift+N**. Drag a chat onto a folder in the sidebar, or choose **Move to Folder…** from the chat's menu. Open the folder to browse and search its chats. Deleting a folder moves its chats back to the main list.
+
+The main menu also opens **Files and Library**, **Models** and **Keyboard Shortcuts**. See [Keyboard shortcuts](@/docs/keyboard-shortcuts.md) to customize the keys you use most.
+
 ## Pick up where you left off
 
 Chats and drafts save on your computer. You can return to a conversation, edit a message, retry an answer, or export a chat.
 
 The chat model picker and **Chat Settings → Preferred Model** both support search by part of a model's name.
+
+Open **Context Usage** beside the composer to see how much of the context window the next message may use. With Ollama, you can adjust the window there. See [longer chats and incomplete answers](@/docs/models-and-providers.md#longer-chats-and-incomplete-answers).
 
 If an answer reaches its length limit, Moose keeps the text and marks it as incomplete. Choose **Continue** to ask the model to pick up where it stopped. To extend another finished answer, open its message options and choose **Continue Response**.
 
@@ -100,7 +110,7 @@ Use the copy button above a table to copy it as Markdown. When selecting a long 
 
 If saving a completed response fails, Moose keeps it visible in the current chat so you can still read and copy it.
 
-To keep a copy of a conversation, choose **Export** from its menu. JSON includes copies of attachments and created documents; Markdown and plain text list their names. All formats keep source excerpts, tool results and web sources. See [conversation exports](@/docs/files-and-documents.md#export-a-conversation).
+To keep a copy of a conversation, choose **Export** from its menu. JSON includes copies of attachments and created files, as well as image requests. Markdown and plain text list file names. All formats keep source excerpts, tool results and web sources. See [conversation exports](@/docs/files-and-documents.md#export-a-conversation).
 
 ## Update Moose
 

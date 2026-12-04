@@ -82,7 +82,7 @@ For Hugging Face errors, check the repository, variant and Ollama compatibility.
 
 ## Update or repair managed Ollama
 
-Moose 0.8.5 includes release details for Ollama 0.40.6. You can check for newer stable Ollama releases without waiting for a new Moose version:
+Moose 1.0.0 includes release details for Ollama 0.40.6. You can check for newer stable Ollama releases without waiting for a new Moose version:
 
 1. Open **Preferences → Ollama & Diagnostics → Manage Ollama**.
 2. Compare **Installed Version** and **Available Version**, then choose **Check for Updates** to refresh the available release from GitHub.
@@ -137,7 +137,7 @@ Moose requests permission before sharing conversation context with a remote prov
 
 Choose **OpenRouter** in the cloud provider list and enter your own OpenRouter API key. Moose checks the key before connecting and finds the available chat models. Model access, usage limits and any charges depend on your account.
 
-Answers appear as they arrive. Pictures and reasoning controls are available where supported by the selected model. OpenRouter is a chat provider; Moose's Web and Calculator tools currently require compatible Ollama or Ollama Cloud models.
+Answers appear as they arrive. Pictures, reasoning, Web and Calculator are available where supported by the selected model.
 
 ### NVIDIA NIM
 
@@ -180,15 +180,17 @@ Reasoning controls depend on what the selected model supports, including compati
 
 ## Longer chats and incomplete answers
 
+Open **Context Usage** beside the composer to see an estimate for your next message. Usage can update while a response arrives. Some providers report token usage without a context limit, so Moose may show a count without a percentage.
+
 With Ollama, Moose checks how much space a request needs and keeps questions and answers together when choosing recent history. It can leave out older exchanges or shorten web excerpts to make room for the next answer. The full saved conversation stays on your device.
 
-Ollama's context window defaults to 16,384 tokens. You can change **Context Window** in **Chat Settings → Ollama Options**. A larger window can hold more, but needs more memory. A very large question, document or set of tool results may still need to be shortened.
+Ollama's context window defaults to 16,384 tokens. Change **Context Window** from the usage panel or in **Chat Settings → Ollama Options**. A larger window can hold more, but needs more memory. A very large question, document or set of tool results may still need to be shortened.
 
 If an answer reaches its length limit, Moose saves what arrived and marks it as incomplete. Choose **Continue** to ask the model to pick up where it stopped. You can also choose **Continue Response** from the options of another finished answer. Continuing uses the conversation so far and can include a shortened part of a long answer; it does not guarantee the model will avoid every repetition.
 
 ## Web and Calculator
 
-Web and Calculator are optional tools for compatible **Ollama** and **Ollama Cloud** models. A model must support tools; other providers, including OpenRouter, do not currently use these tools in Moose.
+Web and Calculator are optional tools for compatible local and cloud models, including supported models on Ollama, Ollama Cloud and OpenRouter. Availability depends on the provider and model's tool support.
 
 Open **Chat Settings → Tools**, enable the tools you want, then choose **Save Changes**. You can also type `/web` or `/calculator` at the start of the message box, either on its own or before a question. `/calc` is a shorter name for Calculator. Use `/web off` or `/calculator off`, or the tool's button above the message box, to turn it off for that chat.
 

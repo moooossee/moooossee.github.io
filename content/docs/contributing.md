@@ -7,6 +7,8 @@ weight = 7
 
 Help more people use Moose in their own language. You can translate the app from your browser on [Weblate](https://hosted.weblate.org/projects/moose/moose/).
 
+In the app, **About Moose → Help Translate** opens the same project.
+
 1. Sign in to Weblate and choose one of the available languages.
 2. Select **Translate**, enter your translation, and save it. You can also help review existing translations.
 
@@ -60,4 +62,8 @@ For database changes, add a migration instead of editing an existing one. When d
 
 Send your pull request to `main`. Explain the problem, resulting behavior, and how you checked the change. Include screenshots for interface changes and link related issues.
 
-Read the project's [full contribution guide](https://github.com/moooossee/moose/blob/main/CONTRIBUTING.md) for current checks and submission guidance. Documentation and thoughtful feedback are contributions too.
+Read the project's [contribution guide](https://github.com/moooossee/moose/blob/main/CONTRIBUTING.md) and [Code of Conduct](https://github.com/moooossee/moose/blob/main/CODE_OF_CONDUCT.md) before contributing.
+
+## Support Moose
+
+If you'd like to support development, you can [buy me a coffee on Ko-fi](https://ko-fi.com/mooosee).
